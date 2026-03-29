@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Ravi Kumar",
+    "email": "ravi@gmail.com",
+    "phone": "9876543210"
+  },
+  {
+    "id": 2,
+    "name": "Sita Reddy",
+    "email": "sita@gmail.com",
+    "phone": "9876543211"
+  },
+  {
+    "id": 3,
+    "name": "Arjun Rao",
+    "email": "arjun@gmail.com",
+    "phone": "9876543212"
+  },
+  {
+    "id": 4,
+    "name": "Meena Sharma",
+    "email": "meena@gmail.com",
+    "phone": "9876543213"
+  },
+  {
+    "id": 5,
+    "name": "Kiran Patel",
+    "email": "kiran@gmail.com",
+    "phone": "9876543214"
+  }
+]
